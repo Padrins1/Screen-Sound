@@ -1,0 +1,14 @@
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\bin\Debug\net10.0\Orientação a obj.exe
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\bin\Debug\net10.0\Orientação a obj.deps.json
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\bin\Debug\net10.0\Orientação a obj.runtimeconfig.json
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\bin\Debug\net10.0\Orientação a obj.dll
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\bin\Debug\net10.0\Orientação a obj.pdb
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\obj\Debug\net10.0\Orientação a obj.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\obj\Debug\net10.0\Orientação a obj.AssemblyInfoInputs.cache
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\obj\Debug\net10.0\Orientação a obj.AssemblyInfo.cs
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\obj\Debug\net10.0\Orientação a obj.csproj.CoreCompileInputs.cache
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\obj\Debug\net10.0\Orientação a obj.dll
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\obj\Debug\net10.0\refint\Orientação a obj.dll
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\obj\Debug\net10.0\Orientação a obj.pdb
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\obj\Debug\net10.0\Orientação a obj.genruntimeconfig.cache
+C:\Users\GabrielAntunes\Desktop\Orientação a obj\obj\Debug\net10.0\ref\Orientação a obj.dll
